@@ -1,0 +1,22 @@
+{
+  "project": "duckusb-service",
+  "name": "DuckUSB-Service",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "apk",
+  "version": "2.1.7 · service.4",
+  "versionCode": 35,
+  "publishedAt": "2026-12-01",
+  "downloads": [
+    {
+      "name": "GitHub 直接下载",
+      "type": "direct",
+      "url": "https://github.com/Moderate-Qi/DuckUSB-Service/releases/download/v2.1.7-service.4/DuckUSB-Service-2.1.7-service.4-arm64.apk"
+    }
+  ],
+  "filename": "DuckUSB-Service-2.1.7-service.4-arm64.apk",
+  "changelog": "https://moderate-qi.github.io/updates/duckusb-service/changelog/v2.1.7-service.4.md",
+  "packageName": "com.strawing.duckusb.servicehide",
+  "bytes": 4729519
+}

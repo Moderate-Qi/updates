@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hma-oss-uid",
+    "name": "HMA-OSS-UID",
+    "category": "Root",
+    "summary": "按应用管理 UID 过滤，在列表中查看每项规则的实际状态。",
+    "icon": "https://moderate-qi.github.io/updates/assets/hma-app.webp",
+    "page": "https://moderate-qi.github.io/updates/apps/hma-oss-uid/",
+    "published": true,
+    "version": "UID 5.0",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/hma-oss-uid/latest.json"
+    ]
+  },
+  {
+    "id": "hyperos-privacy",
+    "name": "MQ HyperOS Privacy",
+    "category": "Root",
+    "summary": "按设备实际安装的系统组件，管理隐私相关的网络访问。",
+    "icon": "https://moderate-qi.github.io/updates/assets/shield.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/hyperos-privacy/",
+    "published": false,
+    "version": "4.1",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/hyperos-privacy/latest.json"
+    ]
+  },
+  {
+    "id": "tsoss-compat",
+    "name": "TrickyStoreOSS-Compat",
+    "category": "Root",
+    "summary": "针对 Android 密钥管理与证书链的兼容性改进。",
+    "icon": "https://moderate-qi.github.io/updates/assets/key.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/tsoss-compat/",
+    "published": true,
+    "version": "compat.20",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/tsoss-compat/latest.json"
+    ]
+  },
+  {
+    "id": "trickyaddon-targets",
+    "name": "TrickyAddon-Targets",
+    "category": "Root",
+    "summary": "自动整理目标应用列表，也能在 WebUI 中批量修改和备份。",
+    "icon": "https://moderate-qi.github.io/updates/assets/list.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/trickyaddon-targets/",
+    "published": true,
+    "version": "92094e4 · targets.3",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/trickyaddon-targets/latest.json"
+    ]
+  },
+  {
+    "id": "skyward",
+    "name": "Skyward Recovery",
+    "category": "Recovery",
+    "summary": "为小米 14 Ultra 适配的 Recovery，覆盖三套 HyperOS 底包。",
+    "icon": "https://moderate-qi.github.io/updates/assets/summit.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/skyward/",
+    "published": true,
+    "version": "0.5.4",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/skyward/os3-a16/latest.json",
+      "https://moderate-qi.github.io/updates/skyward/os3-30x-a16/latest.json",
+      "https://moderate-qi.github.io/updates/skyward/os4-a17/latest.json"
+    ]
+  },
+  {
+    "id": "duckusb-service",
+    "name": "DuckUSB-Service",
+    "category": "LSPosed",
+    "summary": "集中管理 USB 调试相关设置，切换后恢复服务状态。",
+    "icon": "https://moderate-qi.github.io/updates/assets/duck.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/duckusb-service/",
+    "published": true,
+    "version": "2.1.7 · service.4",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/duckusb-service/latest.json"
+    ]
+  },
+  {
+    "id": "hyperos-aod",
+    "name": "HyperOS 全屏 AOD",
+    "category": "LSPosed",
+    "summary": "让小米 14 Ultra 在息屏时，依然显示整幅壁纸。",
+    "icon": "https://moderate-qi.github.io/updates/assets/moon.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/hyperos-aod/",
+    "published": false,
+    "version": "1.2",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/hyperos-aod/latest.json"
+    ]
+  },
+  {
+    "id": "quiet-recorder",
+    "name": "续录",
+    "category": "LSPosed",
+    "summary": "拍动态照片、录视频、用语音输入时，让小米录音机继续录音。",
+    "icon": "https://moderate-qi.github.io/updates/assets/mic.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/quiet-recorder/",
+    "published": true,
+    "version": "1.0.0",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/quiet-recorder/latest.json"
+    ]
+  },
+  {
+    "id": "xhs-downloader",
+    "name": "小红书下载器",
+    "category": "Android 应用",
+    "summary": "选择要保存的照片与视频，按作者和笔记自动整理。",
+    "icon": "https://moderate-qi.github.io/updates/assets/xhs-app.webp",
+    "page": "https://moderate-qi.github.io/updates/apps/xhs-downloader/",
+    "published": false,
+    "version": "1.4.5 Performance · v32",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/xhs-downloader/latest.json"
+    ]
+  },
+  {
+    "id": "pif-dates",
+    "name": "PlayIntegrityFix-Dates",
+    "category": "Root",
+    "summary": "在紧凑的 WebUI 中管理补丁日期，查看配置与同步状态。",
+    "icon": "https://moderate-qi.github.io/updates/assets/calendar.svg",
+    "page": "https://moderate-qi.github.io/updates/apps/pif-dates/",
+    "published": true,
+    "version": "dates1.2",
+    "feeds": [
+      "https://moderate-qi.github.io/updates/pif-dates/latest.json"
+    ]
+  }
+]

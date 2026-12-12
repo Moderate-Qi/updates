@@ -1,0 +1,22 @@
+{
+  "project": "skyward",
+  "name": "Skyward Recovery",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "img",
+  "variant": "os3-30x-a16",
+  "version": "0.5.4",
+  "versionCode": 504,
+  "publishedAt": "2026-12-04",
+  "downloads": [
+    {
+      "name": "夸克网盘",
+      "type": "share",
+      "url": "https://pan.quark.cn/s/b7326b956dd4",
+      "code": "BEtd"
+    }
+  ],
+  "filename": "skyward-aurora-OS3.0.30x.0-a16-0.5.4.img",
+  "changelog": "https://moderate-qi.github.io/updates/skyward/changelog/0.5.4.md"
+}

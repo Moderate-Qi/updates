@@ -1,0 +1,27 @@
+{
+  "project": "trickyaddon-targets",
+  "name": "TrickyAddon-Targets",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "zip",
+  "version": "92094e4 · targets.3",
+  "versionCode": 741,
+  "publishedAt": "2026-11-15",
+  "downloads": [
+    {
+      "name": "GitHub 直接下载",
+      "type": "direct",
+      "url": "https://github.com/Moderate-Qi/TrickyAddon-Targets/releases/download/92094e4-targets.3/TrickyAddon-92094e4-targets.3.zip"
+    },
+    {
+      "name": "蓝奏云",
+      "type": "share",
+      "url": "https://wwbml.lanzouc.com/iizFx4i23sxe",
+      "code": ""
+    }
+  ],
+  "filename": "TrickyAddon-92094e4-targets.3.zip",
+  "changelog": "https://moderate-qi.github.io/updates/trickyaddon-targets/changelog/92094e4-targets.3.md",
+  "bytes": 586433
+}

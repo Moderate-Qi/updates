@@ -1,0 +1,27 @@
+{
+  "project": "hma-oss-uid",
+  "name": "HMA-OSS-UID",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "zip",
+  "version": "UID 5.0",
+  "versionCode": 7304672,
+  "publishedAt": "2026-12-02",
+  "downloads": [
+    {
+      "name": "GitHub 直接下载",
+      "type": "direct",
+      "url": "https://github.com/Moderate-Qi/HMA-OSS-UID/releases/download/UID5.0/HMA-OSS-future-cffe9e36-UID-5.0.zip"
+    },
+    {
+      "name": "蓝奏云",
+      "type": "share",
+      "url": "https://wwbml.lanzouc.com/izBKE4i6d03a",
+      "code": ""
+    }
+  ],
+  "filename": "HMA-OSS-future-cffe9e36-UID-5.0.zip",
+  "changelog": "https://moderate-qi.github.io/updates/hma-oss-uid/changelog/UID5.0.md",
+  "bytes": 3258766
+}

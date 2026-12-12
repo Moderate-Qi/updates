@@ -1,0 +1,8 @@
+{
+  "project": "hyperos-privacy",
+  "name": "MQ HyperOS Privacy",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": false,
+  "format": "zip"
+}

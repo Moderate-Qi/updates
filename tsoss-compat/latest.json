@@ -1,0 +1,21 @@
+{
+  "project": "tsoss-compat",
+  "name": "TrickyStoreOSS-Compat",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "zip",
+  "version": "compat.20",
+  "versionCode": 219,
+  "publishedAt": "2026-12-06",
+  "downloads": [
+    {
+      "name": "蓝奏云",
+      "type": "share",
+      "url": "https://wwbml.lanzouc.com/iT3jG4imu6ub",
+      "code": ""
+    }
+  ],
+  "filename": "TSOSS-3.1.0-199-compat.20-arm64.zip",
+  "changelog": "https://moderate-qi.github.io/updates/tsoss-compat/changelog/compat.20.md"
+}

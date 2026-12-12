@@ -1,0 +1,8 @@
+{
+  "project": "xhs-downloader",
+  "name": "小红书下载器",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": false,
+  "format": "apk"
+}

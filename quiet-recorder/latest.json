@@ -1,0 +1,22 @@
+{
+  "project": "quiet-recorder",
+  "name": "续录",
+  "channel": "stable",
+  "author": "Moderate-Qi",
+  "available": true,
+  "format": "apk",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "publishedAt": "2026-12-06",
+  "downloads": [
+    {
+      "name": "蓝奏云",
+      "type": "share",
+      "url": "https://wwbml.lanzouc.com/i14Yi4inrfng",
+      "code": ""
+    }
+  ],
+  "filename": "QuietRecorder-1.0.0.apk",
+  "changelog": "https://moderate-qi.github.io/updates/quiet-recorder/changelog/1.0.0.md",
+  "packageName": "local.quietrecorder"
+}
